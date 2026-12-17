@@ -8,6 +8,7 @@ A talk by **John Butler** (TU Dublin, School of Mathematics and Statistics) and 
 :alt: The Digital Mirror project poster, with a grid of expression portraits, eigenfaces and a QR code.
 
 The Digital Mirror project poster.
+
 :::
 
 ## Face recognition
