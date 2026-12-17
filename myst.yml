@@ -15,10 +15,10 @@ project:
     - file: 06_maths_delighted_and_similarity.md
     - file: 07_ml_eigenfaces.md
     - file: 08_conclusion.md
-options:
-    logo: images/digital-mirror-logo.gif
-    logo_text: "Digital Mirror"
 
-badges Maths in the Wild-3.png
+
 site:
   template: book-theme
+  options:
+    logo: images/digital-mirror-logo.gif
+    logo_text: "Digital Mirror"
