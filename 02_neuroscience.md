@@ -3,6 +3,7 @@
 :::{figure} images/visual-system.png
 :alt: Diagram of the human visual system showing light from an object passing through the lens to the retina, optic nerve and brain.
 
+
 The visual system: light from an object reaches the retina and the signal travels along the optic nerve to the brain.
 :::
 
