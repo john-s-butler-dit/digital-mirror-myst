@@ -21,4 +21,4 @@ site:
   template: book-theme
   options:
     logo: images/digital-mirror-logo.gif
-    logo_text: "Digital Mirror"
+    logo_text: "Maths in the Wild: Digital Mirror"
