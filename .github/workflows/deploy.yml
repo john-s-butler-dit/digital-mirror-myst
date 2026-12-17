@@ -1,4 +1,4 @@
-name: Digital Mirror MyST
+name: Digital Mirror
 on:
   push:
     branches: [main]
