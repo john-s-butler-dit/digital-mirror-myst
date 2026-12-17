@@ -1,0 +1,18 @@
+version: 1
+project:
+  title: "Digital Mirror: Friend or Foe"
+  authors:
+    - name: John Butler
+    - name: Cian McLoughlin
+  toc:
+    - file: index.md
+    - file: 01_art.md
+    - file: 02_neuroscience.md
+    - file: 03_maths_computer_sees.md
+    - file: 04_ml_many_faces.md
+    - file: 05_maths_sad_and_compare.md
+    - file: 06_maths_delighted_and_similarity.md
+    - file: 07_ml_eigenfaces.md
+    - file: 08_conclusion.md
+site:
+  template: book-theme
