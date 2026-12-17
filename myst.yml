@@ -15,8 +15,8 @@ project:
     - file: 06_maths_delighted_and_similarity.md
     - file: 07_ml_eigenfaces.md
     - file: 08_conclusion.md
-    options:
-        logo_text: "Digital Mirror"
+options:
+    logo_text: "Digital Mirror"
 
 
 site:
