@@ -1,6 +1,4 @@
 version: 1
-options:
-    logo_text: "Digital Mirror"
     
 project:
   title: "Digital Mirror: Friend or Foe"
@@ -19,3 +17,6 @@ project:
     - file: 08_conclusion.md
 site:
   template: book-theme
+options:
+    logo_text: "Digital Mirror"
+
