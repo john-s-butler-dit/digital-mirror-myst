@@ -1,4 +1,7 @@
 version: 1
+options:
+    logo_text: "Digital Mirror"
+    
 project:
   title: "Digital Mirror: Friend or Foe"
   authors:
