@@ -1,4 +1,4 @@
-name: Deploy MyST site
+name: Digital Mirror MyST
 on:
   push:
     branches: [main]
